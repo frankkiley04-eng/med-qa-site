@@ -1,44 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quick Medical Q&A</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <h1>Quick Medical Q&A</h1>
-        <p>Free, fast access to common health answers</p>
-        <div class="disclaimer">
-            <strong>Disclaimer:</strong> For educational purposes only. Always consult a qualified healthcare provider or visit a clinic for medical advice or emergencies.
-        </div>
-    </header>
-
-    <main>
-        <input type="text" id="searchInput" placeholder="Search symptoms, fever, hydration, first aid..." onkeyup="filterQA()">
-
-        <div class="categories">
-            <button class="cat-btn active" onclick="setCategory('All', this)">All</button>
-            <button class="cat-btn" onclick="setCategory('First Aid', this)">First Aid</button>
-            <button class="cat-btn" onclick="setCategory('Symptoms', this)">Symptoms</button>
-            <button class="cat-btn" onclick="setCategory('Prevention', this)">Prevention</button>
-        </div>
-
-        <section id="qaList"></section>
-
-        <section class="ask-box">
-            <h2>Ask a Quick Question</h2>
-            <select id="newCategory">
-                <option value="Symptoms">Symptoms</option>
-                <option value="First Aid">First Aid</option>
-                <option value="Prevention">Prevention</option>
-            </select>
-            <input type="text" id="newQuestion" placeholder="Type your medical question here...">
-            <button onclick="addQuestion()">Post Question</button>
         </section>
-    </main>
+            <h2>Ask a Quick Question</h2>
+            <p>Submit your question below—it will be sent directly to our team for review.</p>
+            <form action="https://formspree.io/f/xrpkryqp" method="POST">
+                <select name="category" id="newCategory">
+                    <option value="Symptoms">Symptoms</option>
+                    <option value="First Aid">First Aid</option>
+                    <option value="Prevention">Prevention</option>
+                </select>
+                <input type="text" name="question" id="newQuestion" placeholder="Type your medical question here..." required>
+                <input type="email" name="email" placeholder="Your email (optional, if you want a direct reply)">
+                <button type="submit">Send Question</button>
+            </form>
+        </section>
 
-    <script src="script.js"></script>
-</body>
-</html>
+

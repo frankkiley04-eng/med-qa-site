@@ -29,7 +29,7 @@ main {
     padding: 0 15px;
 }
 
-#searchInput, #newQuestion, #newCategory {
+#searchInput, #newQuestion, #newCategory, input[type="email"] {
     width: 100%;
     padding: 12px;
     margin-bottom: 12px;
@@ -99,4 +99,8 @@ main {
     border-radius: 6px;
     font-size: 15px;
     cursor: pointer;
+}
+
+.ask-box button:hover {
+    background-color: #095678;
 }
